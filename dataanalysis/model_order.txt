@@ -1,0 +1,14 @@
+--- Optimal Model Order (Lowest BIC) ---
+Mean Equation (ARMA): AR=0, MA=0
+Variance Equation (EGARCH): p=1, o=1, q=1
+Lowest BIC Score: 5954.2546
+
+Note: o=1 indicates the asymmetric leverage effect is active.
+
+--- Preliminary Parameter Estimates (MLE) ---
+mu          0.136438
+omega       0.053193
+alpha[1]    0.200402
+gamma[1]   -0.105020
+beta[1]     0.960409
+nu          6.322719

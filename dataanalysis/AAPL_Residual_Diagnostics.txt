@@ -1,0 +1,12 @@
+--- Ljung-Box Test Results (10 Lags) ---
+
+1. Standardized Residuals (z_t) -> Tests the ARMA Mean Equation
+   P-Value: 0.5032 | Status: PASS
+   (If PASS: No directional autocorrelation left)
+
+2. Squared Standardized Residuals (z_t^2) -> Tests the EGARCH Variance Equation
+   P-Value: 0.9248 | Status: PASS
+   (If PASS: No volatility clustering left)
+
+Conclusion:
+SUCCESS: The model is statistically sound. The residuals are white noise.
